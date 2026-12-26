@@ -7,7 +7,7 @@ name = "Glance"
 description.en = "Self-hosted dashboard that puts all your feeds in one place"
 description.fr = "Tableau de bord auto-hébergé qui regroupe tous vos flux au même endroit"
 
-version = "0.8.8~ynh1"
+version = "0.8.9~ynh1"
 
 maintainers = []
 
@@ -45,14 +45,14 @@ ram.runtime = "50M"
     [resources.sources.main]
     in_subdir = false
     extract   = true
-    amd64.url = "https://github.com/glanceapp/glance/releases/download/v0.8.8/glance-linux-amd64.tar.gz"
-    amd64.sha256 = "396b1ee30337afd5cac8d2e744dd449674d9691156536363096c1b92d96b291b"
-    arm64.url = "https://github.com/glanceapp/glance/releases/download/v0.8.8/glance-linux-arm64.tar.gz"
-    arm64.sha256 = "3aee9fee61b9c5ce9a2b68f415db0806a5e0096e335d0bb4f1fee064932d2124"
-    armhf.url = "https://github.com/glanceapp/glance/releases/download/v0.8.8/glance-linux-armv7.tar.gz"
-    armhf.sha256 = "e8516e98d05f6aba55b655941b0e9c740936161ae7f4055634d59eac28e19c04"
-    i386.url = "https://github.com/glanceapp/glance/releases/download/v0.8.8/glance-linux-386.tar.gz"
-    i386.sha256 = "47a139849de465e4fda2fe4b95e3f4e2f1408eda492feb4e7b921d2ad0a10f14"
+    amd64.url = "https://github.com/glanceapp/glance/releases/download/v0.8.9/glance-linux-amd64.tar.gz"
+    amd64.sha256 = "f9b364a994e028bb5bdb0985dbd269b0247348876c88cdd17d5840aebe76a6e4"
+    arm64.url = "https://github.com/glanceapp/glance/releases/download/v0.8.9/glance-linux-arm64.tar.gz"
+    arm64.sha256 = "535944bb5d4138ebb38414e477023a2487e89450f21c23e83cda13c7b5af8cdf"
+    armhf.url = "https://github.com/glanceapp/glance/releases/download/v0.8.9/glance-linux-armv7.tar.gz"
+    armhf.sha256 = "cdaf93c0da0b93d310f70727c26b811d7807c628c3fc7ceb86b4f9a36f882fb0"
+    i386.url = "https://github.com/glanceapp/glance/releases/download/v0.8.9/glance-linux-386.tar.gz"
+    i386.sha256 = "95b7c80dbcd0e586d351ba25861c7bb0a06aa61fd637e2bddf61addb07f4ab22"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "^glance-linux-amd64.tar.gz$"
